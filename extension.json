@@ -1,0 +1,11 @@
+{
+  "type": "extension",
+  "name": "BVP",
+  "description": "Tab BVP - CAD2Topo, Cad2Pipe",
+  "author": "Bim Vision Plus",
+  "author_profile": "https://github.com/Hoangduong314",
+  "url": "https://github.com/Hoangduong314/pyrevit-bvp.git",
+  "website": "",
+  "image": "",
+  "dependencies": []
+}
